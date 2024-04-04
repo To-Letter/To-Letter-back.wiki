@@ -5,4 +5,4 @@
 4. 마이페이지
 5. 마이페이지 수정
 6. 2차 인증(이메일 인증) - 수정 중
-![image](https://github.com/To-Letter/To-Letter-back/assets/79007447/90381716-d155-4cc6-bdf6-b62ca2c6b71b)
+![캡처](https://github.com/To-Letter/To-Letter-back/assets/79007447/d34865e2-292c-465d-b3d7-1534548b8c3a)
