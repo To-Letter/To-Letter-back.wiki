@@ -7,3 +7,4 @@
 6. 2차 인증(이메일 인증) - 이메일 보내기(2차 인증 코드), 인증 코드 검증
 ![캡처](https://github.com/To-Letter/To-Letter-back/assets/79007447/d34865e2-292c-465d-b3d7-1534548b8c3a)
 7. 탈퇴 - 로컬
+8. 토큰
