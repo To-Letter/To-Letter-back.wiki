@@ -42,5 +42,5 @@ Team to.Letter 규칙 <a id="N5"></a>
 
 front api 질의 및 요청 <a id="N6"></a>
 -----------
-[front api 질의 및 요청](https://github.com/To-Letter/To-Letter-front/wiki/front-api-질의-및-요청)
+[front api 질의 및 요청](https://github.com/To-Letter/To-Letter-back/wiki/front-api-질의-및-요청)
 
