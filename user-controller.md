@@ -2,7 +2,7 @@
 ========
 ### 1. post 통신에 쿼리 문이 포함된 경우가 종종 확인되었는데, 의도하신 부분인지 여쭙고 싶습니다..!
 
-    > /users/su/confirmNickname <br/>
+    > /users/su/confirmNickname
     > /users/su/confirmEmai
 
 <br/>
