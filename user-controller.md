@@ -1,3 +1,26 @@
+2024-09-19<a id="#user240920"></a>
+=============
+### 1. 응답 헤더 누락의 건
+> 각설이 등장!
+
+|오류 사진|
+|------|
+|<img src="https://github.com/user-attachments/assets/9d68af01-5e34-4811-8dec-1a262fe9ddfd" width="1080" height="1000">|
+|<img src="https://github.com/user-attachments/assets/2246280a-507b-49c4-a763-f7370bcfd09f" width="1080" height="500">|
+> 위 사진은 참고용입니다! <br/>
+
++ 로그인 성공 시 크롬 개발자 도구 > network 칸에서는 각각의 토큰이 제대로 읽혀지고 있음에도(첫 번째 사진) 코드상에서 콘솔을 찍으면 null 값이 나오는(두 번째 사진), 그러니까 클라이언트에서는 헤더값이 읽히지 않는 사태가 등장하였습니다...
++ 관련하여 오류를 찾아본 결과 스택 오버플로우에서 같은 사례의 질문을 찾게 되었는데, 백엔드에서 처리해주어야하는 것 같아 적어둡니다..!
++ 아래 링크 확인 부탁드립니다! <br/>
++ [사례1](https://stackoverflow.com/questions/48777244/angular-5-http-client-has-authorization-missing-from-the-response-header) <br/>
++ [사례2](https://stackoverflow.com/questions/72929467/angular-httpresponse-header-authorization-is-null) <br/>
+
+
+
+<br/>
+<br/>
+
+
 2024-09-19<a id="#user240919"></a>
 =============
 ### A. 당일 화상 회의로 해결
