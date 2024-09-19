@@ -1,3 +1,19 @@
+2024-09-19<a id="#user240919"></a>
+=============
+### A. 당일 화상 회의로 해결
+### 1. CORS 이슈 해결 요청
+```
+localhost/:1 Access to XMLHttpRequest at 'http://43.201.38.97:3000/users/su/login' from origin 'http://localhost:3000' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.
+```
+
+### 2. 리이슈 토큰 포스트맨 방식 확인 요청
+
+### 3. 당분간 엑세스 토큰 유지 시간 2분으로 줄여줄 것 요청
+
+<br/>
+<br/>
+
+
 2024-09-18<a id="user240918"></a>
 ========
 ### 1. post 통신에 쿼리 문이 포함된 경우가 종종 확인되었는데, 의도하신 부분인지 여쭙고 싶습니다..!
