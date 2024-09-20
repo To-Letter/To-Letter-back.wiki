@@ -15,10 +15,11 @@
 + [사례1](https://stackoverflow.com/questions/48777244/angular-5-http-client-has-authorization-missing-from-the-response-header) <br/>
 + [사례2](https://stackoverflow.com/questions/72929467/angular-httpresponse-header-authorization-is-null) <br/>
 
-
-
 <br/>
 <br/>
+
+#### A.
+> 해당 내용 파악 후 설정 완료. 프론트 측에서 시도 후 잘 되는지 확인 바람
 
 
 2024-09-19<a id="#user240919"></a>
