@@ -3,7 +3,7 @@
 ***
 ### 1. aws로 로그인을 합니다.(2차 인증 해야함)
 
-![로그인](https://github.com/user-attachments/assets/8bd99727-677a-4a04-9592-262d511b597d)
+![로그인](https://github.com/user-attachments/assets/3f05530f-0395-4741-baf6-272e6a9fbe64)
 
 > 이때, 오른쪽 위에 서울인지 잘 확인하세요. 서울 아니면 인스턴스가 안볼일거에요
 
