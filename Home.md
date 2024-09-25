@@ -5,6 +5,7 @@
 4. [회의록](#N4)
 5. [Team to.Letter 규칙](#N5)
 6. [front api 질의 및 요청](#N6)
+7. [aws로 백엔드 로그 확인](#N7)
 
 To Letter 소개 <a id="N1"></a>
 -----------
@@ -43,4 +44,8 @@ Team to.Letter 규칙 <a id="N5"></a>
 front api 질의 및 요청 <a id="N6"></a>
 -----------
 [front api 질의 및 요청](https://github.com/To-Letter/To-Letter-back/wiki/front-api-질의-및-요청)
+
+aws로 백엔드 로그 확인 <a id="N7"></a>
+-----------
+[aws로 백엔드 로그 확인](https://github.com/To-Letter/To-Letter-back/wiki/aws%EB%A1%9C-%EB%B0%B1%EC%97%94%EB%93%9C-%EB%A1%9C%EA%B7%B8-%ED%99%95%EC%9D%B8)
 
