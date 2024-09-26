@@ -45,7 +45,7 @@ front api 질의 및 요청 <a id="N6"></a>
 -----------
 [front api 질의 및 요청](https://github.com/To-Letter/To-Letter-back/wiki/front-api-질의-및-요청)
 
-aws로 백엔드 로그 확인 <a id="N7"></a>
+서버 확인 <a id="N7"></a>
 -----------
-[aws로 백엔드 로그 확인](https://github.com/To-Letter/To-Letter-back/wiki/aws%EB%A1%9C-%EB%B0%B1%EC%97%94%EB%93%9C-%EB%A1%9C%EA%B7%B8-%ED%99%95%EC%9D%B8)
+[서버 확인](https://github.com/To-Letter/To-Letter-back/wiki/aws%EB%A1%9C-%EB%B0%B1%EC%97%94%EB%93%9C-%EB%A1%9C%EA%B7%B8-%ED%99%95%EC%9D%B8)
 
