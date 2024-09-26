@@ -47,5 +47,5 @@ front api 질의 및 요청 <a id="N6"></a>
 
 서버 확인 <a id="N7"></a>
 -----------
-[서버 확인](https://github.com/To-Letter/To-Letter-back/wiki/aws%EB%A1%9C-%EB%B0%B1%EC%97%94%EB%93%9C-%EB%A1%9C%EA%B7%B8-%ED%99%95%EC%9D%B8)
+[서버 확인](https://github.com/To-Letter/To-Letter-back/wiki/%EC%84%9C%EB%B2%84-%ED%99%95%EC%9D%B8)
 
