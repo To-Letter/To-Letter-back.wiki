@@ -39,3 +39,22 @@ request, response data 정리 모음
     "error": "refreshToken 만료되었습니다. 다시 로그인하세요"
 }
 ```
+
+<br>
+<br>
+
+# request
+-----------------
+1. token
+header - accessToken, refreshToken 추가
+
+2. requestBody
+```
+{
+  "address": "경기도 군포시",
+  "email": "string",
+  "loginType": "localLogin/kakaoLogin",
+  "nickname": "string",
+  "password": "string"
+}
+```
