@@ -3,10 +3,39 @@ request, response data 정리 모음
 
 # response
 -----------------
-1. response
-
-|사진|설명|
-|||
-|![image](https://github.com/user-attachments/assets/9f2a9194-3f47-4b88-8c09-af7e2cd4f795)|response 데이터 없을 때|
-|![image](https://github.com/user-attachments/assets/688571ca-d46b-4fca-a2c7-060786c0a6de)|response 데이터 있을 때|
-|![image](https://github.com/user-attachments/assets/02eafee0-d2ea-499c-b83d-cca66bc27b0a)|에러메시지|
+1. response 데이터 없을 때
+```
+{
+    "responseCode": 200,
+    "responseMessage": "로그인 성공",
+    "responseData": ""
+}
+```
+2. response 데이터 있을 때
+```
+{
+    "responseCode": 200,
+    "responseMessage": "유저 정보 보여주기 성공",
+    // responseData는 api마다 다름
+    "responseData": {
+        "nickname": "test",
+        "email": "test@naver.com",
+        "address": "서울특별시 종로구 세종대로 172 "
+    }
+}
+```
+3. 에러메시지
+```
+{
+    "responseCode": 401,
+    "responseMessage": "로그인 실패 / 비밀번호 틀림",
+    "responseData": ""
+}
+```
+```
+{
+    "code": 1003,
+    "message": "만료된 토큰입니다.",
+    "error": "refreshToken 만료되었습니다. 다시 로그인하세요"
+}
+```
