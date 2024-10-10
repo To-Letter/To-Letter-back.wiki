@@ -2,7 +2,6 @@ request, response data 정리 모음
 =================
 
 # response
------------------
 1. response 데이터 없을 때
 ```
 {
@@ -44,7 +43,6 @@ request, response data 정리 모음
 <br>
 
 # request
------------------
 1. accessToken, refreshToken 추가
 
 2. requestBody
