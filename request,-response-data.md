@@ -45,8 +45,7 @@ request, response data 정리 모음
 
 # request
 -----------------
-1. token
-header - accessToken, refreshToken 추가
+1. accessToken, refreshToken 추가
 
 2. requestBody
 ```
