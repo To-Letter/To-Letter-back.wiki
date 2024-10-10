@@ -51,10 +51,10 @@ header - accessToken, refreshToken 추가
 2. requestBody
 ```
 {
-  "address": "경기도 군포시",
-  "email": "string",
-  "loginType": "localLogin/kakaoLogin",
-  "nickname": "string",
-  "password": "string"
+    "password" : "test123",
+    "nickname" : "test",
+    "address" : "경기도 군포시 한세로 30",
+    "email" : "test@naver.com",
+    "loginType" : "localLogin"
 }
 ```
