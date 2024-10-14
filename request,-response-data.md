@@ -31,6 +31,16 @@ request, response data 정리 모음
     "responseData": ""
 }
 ```
+![image](https://github.com/user-attachments/assets/4dccac7a-b332-4f9f-9747-c3e948bd77ff)
+```
+{
+    "status": 401,
+    "code": "UNAUTHORIZED_EXCEPTION",
+    "message": "같은 이메일이 존재합니다."
+}
+```
+![image](https://github.com/user-attachments/assets/bc17956f-441a-4d93-a453-4f0028142429)
+
 ```
 {
     "code": 1003,
