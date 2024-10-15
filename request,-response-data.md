@@ -26,8 +26,8 @@ request, response data 정리 모음
 3. 에러메시지
 ```
 {
-    "responseCode": 401,
-    "responseMessage": "로그인 실패 / 비밀번호 틀림",
+    "responseCode": 403,
+    "responseMessage": "로그인 실패 / 2차 인증 안됨",
     "responseData": ""
 }
 ```
