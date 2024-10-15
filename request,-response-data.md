@@ -42,6 +42,17 @@ request, response data 정리 모음
 }
 ```
 ![image](https://github.com/user-attachments/assets/96cda846-0808-4a13-bd47-db8b5027459e)
+> 
+> 위처럼 HTTP STATUS CODE 200을 보내지만 에러 메시지를 보내는 응답은 내가 만든 기능에서 에러 처리를 하는 것.
+<br>
+
+{
+    "responseCode": 401,
+    "responseStatus": "401 UnAuthorized",
+    "responseMessage": "유저가 존재하지 않습니다."
+}
+```
+![image](https://github.com/user-attachments/assets/5c4a3bdd-541f-4158-a022-e4bdcab127cd)
 <br>
 
 ```
@@ -52,6 +63,9 @@ request, response data 정리 모음
 }
 ```
 ![image](https://github.com/user-attachments/assets/009f7ea8-9ca8-497c-9ee6-b0e6b0b73326)
+>
+> 위처럼 Http Status Code 역시 같은 에러를 보내는 것은 내가 만든 기능보다는 그 외(카카오 통신 오류, filter에서 오류 등)에서 오류 발생 <br>
+> 
 <br>
 
 ```
