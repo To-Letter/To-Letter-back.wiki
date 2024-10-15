@@ -46,6 +46,7 @@ request, response data 정리 모음
 > 위처럼 HTTP STATUS CODE 200을 보내지만 에러 메시지를 보내는 응답은 내가 만든 기능에서 에러 처리를 하는 것.
 <br>
 
+```
 {
     "responseCode": 401,
     "responseStatus": "401 UnAuthorized",
