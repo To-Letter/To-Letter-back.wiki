@@ -32,22 +32,36 @@ request, response data 정리 모음
 }
 ```
 ![image](https://github.com/user-attachments/assets/4dccac7a-b332-4f9f-9747-c3e948bd77ff)
-```
-{
-    "status": 401,
-    "code": "UNAUTHORIZED_EXCEPTION",
-    "message": "같은 이메일이 존재합니다."
-}
-```
-![image](https://github.com/user-attachments/assets/bc17956f-441a-4d93-a453-4f0028142429)
+<br>
 
 ```
 {
-    "code": 1003,
-    "message": "만료된 토큰입니다.",
-    "error": "refreshToken 만료되었습니다. 다시 로그인하세요"
+    "responseCode": 403,
+    "responseStatus": "FORBIDDEN_EXCEPTION",
+    "responseMessage": "유저 없음."
 }
 ```
+![image](https://github.com/user-attachments/assets/96cda846-0808-4a13-bd47-db8b5027459e)
+<br>
+
+```
+{
+    "responseCode": 500,
+    "responseStatus": "INTERNAL_SERVER_EXCEPTION",
+    "responseMessage": "400 Bad Request: \"{\"error\":\"invalid_grant\",\"error_description\":\"authorization code not found for code=QbM2RkhltUBJZd0vCU-xBwFImF_GygrPySs8kYqARuNTZtJ78RsMuAAAAAQKPXPrAAABko2afyKt1856Xp2T3g\",\"error_code\":\"KOE320\"}\""
+}
+```
+![image](https://github.com/user-attachments/assets/009f7ea8-9ca8-497c-9ee6-b0e6b0b73326)
+<br>
+
+```
+{
+    "code": 1002,
+    "message": "빈 문자열 토큰입니다.",
+    "error": "빈 문자열입니다. 다시 로그인해주세요."
+}
+```
+![image](https://github.com/user-attachments/assets/12a31724-4cde-4dd4-9b6b-75a63d9548d0)
 
 <br>
 <br>
