@@ -1,5 +1,5 @@
 <h1><a href="https://github.com/To-Letter/To-Letter-back/wiki">🏠Home</a></h1>
-<h1>📫Team To Letter</a></h1>
+<h1>📫Team To Letter[Back]</a></h1>
  <ul>
   <li><a href="https://github.com/To-Letter/To-Letter-front/wiki/Team-to-Letter-%EA%B7%9C%EC%B9%99">📋규칙</a></li>
   <li><a href="https://github.com/To-Letter/To-Letter-back/wiki">📑back-wiki</a></li>
