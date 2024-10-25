@@ -22,5 +22,5 @@
  <ul>
   <li><a href="https://github.com/To-Letter/To-Letter-back/wiki/%EC%84%9C%EB%B2%84-%ED%99%95%EC%9D%B8">🖥️서버 확인</a></li>
   <li><a href="https://github.com/To-Letter/To-Letter-back/wiki/request,-response-data">🗂️request, response data</a></li>
-  <li><a href="https://github.com/To-Letter/To-Letter-back/wiki/front-api-%EC%A7%88%EC%9D%98-%EB%B0%8F-%EC%9A%94%EC%B2%AD">🗂️front api 질의 및 요청</a></li>
+  <li><a href="https://github.com/To-Letter/To-Letter-back/wiki/front-api-%EC%A7%88%EC%9D%98-%EB%B0%8F-%EC%9A%94%EC%B2%AD">❓front api 질의 및 요청</a></li>
  </ul>
