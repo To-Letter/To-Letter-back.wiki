@@ -3,7 +3,7 @@
  <ul>
   <li><a href="https://github.com/To-Letter/To-Letter-front/wiki/Team-to-Letter-%EA%B7%9C%EC%B9%99">📋규칙</a></li>
   <li><a href="https://github.com/To-Letter/To-Letter-back/wiki">📑back-wiki</a></li>
-  <li><a href="https://github.com/To-Letter/To-Letter-front/wiki/To-Letter-Wiki">📑front-wiki</a></li>
+  <li><a href="https://github.com/To-Letter/To-Letter-front/wiki">📑front-wiki</a></li>
   <li><A href="https://github.com/To-Letter/To-Letter-back/wiki/%EA%B8%B0%EB%8A%A5-%EC%84%A4%EB%AA%85">💻기능 설명</a></li>
  </ul>
 
