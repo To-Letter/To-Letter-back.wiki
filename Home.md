@@ -48,4 +48,5 @@ front api 질의 및 요청 <a id="N6"></a>
 서버 확인 <a id="N7"></a>
 -----------
 [서버 확인](https://github.com/To-Letter/To-Letter-back/wiki/%EC%84%9C%EB%B2%84-%ED%99%95%EC%9D%B8)
+[서버 구축](https://github.com/To-Letter/To-Letter-back/wiki/%EC%84%9C%EB%B2%84-%EA%B5%AC%EC%B6%95)
 
